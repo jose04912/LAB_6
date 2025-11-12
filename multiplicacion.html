@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora - Multiplicación</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🧮 Calculadora Web Interactiva</h1>
+            <p class="subtitle">Operación de Multiplicación</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="calculator-container">
+            <div class="calculator-header">
+                <span class="operation-symbol">✖️</span>
+                <h2>Multiplicación</h2>
+            </div>
+
+            <form class="calculator-form" id="calculatorForm">
+                <div class="input-group">
+                    <label for="num1">Primer número:</label>
+                    <input type="number" id="num1" step="any" placeholder="Ingrese el primer número" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="num2">Segundo número:</label>
+                    <input type="number" id="num2" step="any" placeholder="Ingrese el segundo número" required>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit" class="btn btn-calculate">Calcular</button>
+                    <button type="button" class="btn btn-clear" id="btnClear">Limpiar</button>
+                </div>
+            </form>
+
+            <div class="result-container" id="resultContainer">
+                <div class="result-label">Resultado:</div>
+                <div class="result-value" id="resultValue">0</div>
+            </div>
+
+            <a href="index.html" class="btn-back">← Volver al Menú</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Calculadora Web Interactiva | Diseñada con HTML, CSS y JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="calculadora.js"></script>
+</body>
+</html>
